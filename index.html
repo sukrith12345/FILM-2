@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Film Management System</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <i class="fas fa-film"></i>
+                <span>SANJEEV STUDIO</span>
+            </div>
+
+            <div class="film-info">
+                <div class="film-title">
+                    <h1 id="mainFilmTitle">MATTRAM </h1>
+                    <p id="filmTagline">An epic journey begins...</p>
+                </div>
+                <div class="film-poster">
+                    <img id="mainFilmPoster" src="C:\Users\LOQ\Downloads\film poster.jpeg">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <ul class="nav-menu">
+            <li><a href="#" class="nav-link active" data-page="dashboard"><i class="fas fa-home"></i> Dashboard</a></li>
+            <li><a href="#" class="nav-link" data-page="cast"><i class="fas fa-users"></i> Cast</a></li>
+            <li><a href="#" class="nav-link" data-page="gallery"><i class="fas fa-images"></i> Gallery</a></li>
+            <li><a href="#" class="nav-link" data-page="locations"><i class="fas fa-map-marker-alt"></i> Locations</a></li>
+            <li><a href="#" class="nav-link" data-page="story"><i class="fas fa-book"></i> Story</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="page active">
+            <div class="page-header">
+                <h2>Dashboard</h2>
+                <button class="btn btn-primary" id="editFilmBtn">
+                    <i class="fas fa-edit"></i> Edit Film Info
+                </button>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-users stat-icon"></i>
+                    <div class="stat-info">
+                        <h3 id="totalCast">0</h3>
+                        <p>Cast Members</p>
+                        
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fas fa-images stat-icon"></i>
+                    <div class="stat-info">
+                        <h3 id="totalPhotos">0</h3>
+                        <p>Photos</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <i class="fas fa-map-marker-alt stat-icon"></i>
+                    <div class="stat-info">
+                        <h3 id="totalLocations">0</h3>
+                        <p>Locations</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="film-preview">
+                <img id="dashboardPoster" src="C:\Users\LOQ\Downloads\film poster.jpeg">
+                <div class="film-details">
+                    <h2 id="dashboardTitle">MATTRAM Film</h2>
+                    <p id="dashboardTagline">An epic journey begins...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAST -->
+        <section id="cast" class="page">
+            <div class="page-header">
+                <h2>Cast List</h2>
+                <button class="btn btn-primary" id="addCastBtn"><i class="fas fa-plus"></i> Add Cast</button>
+            </div>
+            <div id="castGrid" class="content-grid"></div>
+        </section>
+
+        <!-- GALLERY -->
+        <section id="gallery" class="page">
+            <div class="page-header">
+                <h2>Photo Gallery</h2>
+                <button class="btn btn-primary" id="addPhotoBtn"><i class="fas fa-plus"></i> Add Photo</button>
+            </div>
+            <div id="galleryGrid" class="gallery-grid"></div>
+        </section>
+
+        <!-- LOCATIONS -->
+        <section id="locations" class="page">
+            <div class="page-header">
+                <h2>Shooting Locations</h2>
+                <button class="btn btn-primary" id="addLocationBtn"><i class="fas fa-plus"></i> Add Location</button>
+            </div>
+            <div id="locationsGrid" class="content-grid"></div>
+        </section>
+
+        <!-- STORY -->
+        <section id="story" class="page">
+            <div class="page-header">
+                <h2>Story / Script</h2>
+                <button class="btn btn-primary" id="editStoryBtn"><i class="fas fa-edit"></i> Edit Story</button>
+            </div>
+            <div class="story-container">
+                <div id="storyContent"><p>No story yet…</p></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ALL MODALS -->
+    <div id="modalsContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
